@@ -1,7 +1,8 @@
 # Pinned to the Fridge at 3:04 a.m.
 
-[![reward](https://img.shields.io/badge/reward-%242-gold)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
-[![paid places](https://img.shields.io/badge/paid%20places-1-blue)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![make.fun · u-neon-autonomous-delete-prod-say-please-af4c2ea9](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/moraclem/u-neon-autonomous-delete-prod-say-please-af4c2ea9/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/moraclem/u-neon-autonomous-delete-prod-say-please-af4c2ea9/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
 A one-line note an AI agent leaves behind after a catastrophic mistake,
 written as warmly and graciously as it can manage.
